@@ -98,7 +98,7 @@ overrides:
   # not backport to old minor lines: 0.34.5 was left vulnerable with no 0.34.6,
   # and the fix required crossing 0.34 -> 0.35. A `<0.36` bound would therefore
   # pin us below the next fix instead of ahead of it.
-  sharp: '>=0.35.4 <1'
+  sharp: '>=0.35.5 <1'
   # Quadratic-complexity DoS via YAML merge-key chains. Both live majors are
   # affected and each has its own patch, so each line is raised in place rather
   # than collapsed: `@istanbuljs/load-nyc-config` needs js-yaml 3.x, whose
